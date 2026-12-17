@@ -29,13 +29,24 @@ export type CvEducation = {
 
 export const cvExperience: CvExperience[] = [
   {
+    company: "Launchpoint",
+    location: "Remote",
+    dates: "2026 – Present",
+    role: "Product Designer (Freelance Contract)",
+    href: "https://launchpointhq.com/",
+    highlight: [
+      "Full-time, leading the mobile app and full product redesign through launch.",
+      "Designed the websites and launch assets, helping the team reach a $45M Series A.",
+    ],
+  },
+  {
     company: "Freelance",
     location: "Remote",
     dates: "2026 – Present",
     role: "Product Designer",
     highlight: [
       "End-to-end design for scaling products, from the first user interview to the shipped screen.",
-      "Full-time or fractional designer for teams without in-house design.",
+      "Full-stack design and development, taking products from Figma to production code.",
     ],
   },
   {
@@ -50,7 +61,6 @@ export const cvExperience: CvExperience[] = [
     // to open. `preview-shot-19` and `preview-shot-22` are off the grid.
     highlight: [
       "Redesigned Matcha.xyz from scratch, adding monetization flows that generated revenue.",
-      "Shipped the 0x API dashboard in 5 weeks; helped scale API revenue to $100K+/month.",
       "Led marketing design for a year: campaigns, video, and web that grew adoption.",
     ],
   },
@@ -61,10 +71,7 @@ export const cvExperience: CvExperience[] = [
     role: "Product Designer (Contract)",
     href: "https://boldvoice.com/",
     logoUrls: ["/logos/boldvoice.webp"],
-    highlight: [
-      "Sole designer for an accent-training app with 50K+ users, pairing with one developer.",
-      "Prioritized high-ROI improvements over a full redesign to maximize impact.",
-    ],
+    highlight: "Sole designer for an accent-training app with 50K+ users, pairing with one developer.",
   },
   {
     company: "Moody's",
@@ -73,10 +80,7 @@ export const cvExperience: CvExperience[] = [
     role: "Product Designer (Contract)",
     href: "https://www.moodys.com/",
     logoUrls: ["/logos/moodys.png"],
-    highlight: [
-      "Redesigned financial-analysis tools for institutional analysts, improving data discovery.",
-      "Shaped UX for company profiles and government entities used by thousands of analysts.",
-    ],
+    highlight: "Redesigned financial-analysis tools for institutional analysts, improving data discovery.",
   },
   {
     company: "TM",

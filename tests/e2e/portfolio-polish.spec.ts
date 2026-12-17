@@ -3715,8 +3715,10 @@ test("presents complete work history, education, and the resume PDF in the reade
   // jobs are the list's own children rather than every listitem under it.
   const jobs = workHistory.locator(":scope > li")
 
-  await expect(jobs).toHaveCount(6)
+  await expect(jobs).toHaveCount(7)
+  await expect(workHistory.getByRole("heading", { name: "Product Designer (Freelance Contract) at Launchpoint" })).toBeVisible()
   await expect(workHistory.getByRole("heading", { name: "Freelance Product Designer" })).toBeVisible()
+  await expect(jobs.first()).toContainText("Launchpoint")
   await expect(jobs.first()).toContainText("2026 – Present")
   await expect(jobs.last()).toContainText("Incubeta (Google)")
   await expect(education.getByRole("listitem")).toHaveCount(2)
