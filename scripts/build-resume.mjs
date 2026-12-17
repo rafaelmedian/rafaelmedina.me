@@ -49,13 +49,23 @@ const links = [
 
 const work = [
   {
+    company: "Launchpoint",
+    place: "Remote",
+    dates: "Nov 2026 - Present",
+    role: "Product Designer (Freelance Contract)",
+    bullets: [
+      "Full-time, leading the mobile app and full product redesign through launch.",
+      "Designed the websites and launch assets, helping the team reach a $45M Series A.",
+    ],
+  },
+  {
     company: "Freelance",
     place: "Remote",
-    dates: "2026 - Present",
+    dates: "March 2026 - Present",
     role: "Product Designer",
     bullets: [
       "End-to-end design for scaling products, from the first user interview to the shipped screen.",
-      "Full-time or fractional designer for teams without in-house design.",
+      "Full-stack design and development, taking products from Figma to production code.",
     ],
   },
   {
@@ -65,7 +75,6 @@ const work = [
     role: "Senior Product Designer",
     bullets: [
       "Redesigned Matcha.xyz from scratch, adding monetization flows that generated revenue.",
-      "Shipped the 0x API dashboard in 5 weeks; helped scale API revenue to $100K+/month.",
       "Led marketing design for a year: campaigns, video, and web that grew adoption.",
     ],
   },
@@ -76,7 +85,6 @@ const work = [
     role: "Product Designer (Contract)",
     bullets: [
       "Sole designer for an accent-training app with 50K+ users, pairing with one developer.",
-      "Prioritized high-ROI improvements over a full redesign to maximize impact.",
     ],
   },
   {
@@ -86,7 +94,6 @@ const work = [
     role: "Product Designer (Contract)",
     bullets: [
       "Redesigned financial-analysis tools for institutional analysts, improving data discovery.",
-      "Shaped UX for company profiles and government entities used by thousands of analysts.",
     ],
   },
   {
@@ -97,7 +104,6 @@ const work = [
     bullets: [
       "Chainlink: partnered with the Design Director on internal tools and the brand system.",
       "Twilio: led a full redesign of the developer tools platform, grounded in user interviews.",
-      "Onit: rebuilt the logic builder in React. Design engineering, before AI took over.",
     ],
   },
   {
@@ -231,14 +237,14 @@ const html = `<!doctype html>
       h1 { color: var(--title); }
       .contact { text-align: right; }
 
-      /* 22px, down from 26px, to make room for the second Freelance point
-         without spilling past the page's bottom margin. */
-      section { padding-top: 22px; }
-      section + section { margin-top: 22px; border-top: 1px solid var(--hairline); }
+      /* 18px, down from 26px, to make room for Launchpoint without spilling
+         past the page's bottom margin. */
+      section { padding-top: 18px; }
+      section + section { margin-top: 18px; border-top: 1px solid var(--hairline); }
 
       /* Dates hang alone in a column of their own, the range broken over two
          lines, so the copy never shares a line with them. */
-      .entries { display: grid; gap: 24px; }
+      .entries { display: grid; gap: 18px; }
       .entries > li, .skills > div { display: grid; grid-template-columns: 96px 1fr; column-gap: 24px; }
       .rail { grid-column: 1; grid-row: 1; color: var(--muted-soft); }
       .body { grid-column: 2; grid-row: 1; }

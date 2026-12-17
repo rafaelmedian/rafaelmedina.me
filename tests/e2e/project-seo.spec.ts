@@ -79,7 +79,7 @@ test("the resume page ships its own metadata and the whole history without JavaS
 
   // Jobs are the history list's own children; an entry with two points nests a
   // list of its own inside them.
-  await expect(page.getByRole("list", { name: "Work history" }).locator(":scope > li")).toHaveCount(6)
+  await expect(page.getByRole("list", { name: "Work history" }).locator(":scope > li")).toHaveCount(7)
   await expect(page.getByRole("list", { name: "Education" }).getByRole("listitem")).toHaveCount(2)
   // The page's own h1 is "Resume", so the entries under it are h2 and
   // the schools h3: the same component sits under an h2 in the About sheet,
